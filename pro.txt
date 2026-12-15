@@ -1,2 +1,1 @@
-This is student management system
-This student marks page will added 
+This is new update
