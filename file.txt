@@ -1,3 +1,4 @@
 The School management system
 The Student attendamce manager
 The student sports management team page
+the pages will be added
