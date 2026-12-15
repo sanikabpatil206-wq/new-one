@@ -1,1 +1,2 @@
 The School management system
+The Student attendamce manager
